@@ -1,0 +1,6 @@
+{
+  "name": "WaliCare",
+  "description": "Aplikasi pendampingan, manajemen murid, catatan perkembangan, dan laporan akhir Guru Wali Kelas SMA NEGERI 03 BOMBANA.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
